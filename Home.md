@@ -13,4 +13,6 @@ The img download whould result in a .xz file in your downloads directory. This i
 Again this is fairly OS dependent, but [prepare the sd card](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#2-prepare-the-sd-card) has good instructions. Since I am using a chromebook, I followed a different approach to flash the ubuntu img to my sd card. Chrome OS has a recovery utility useful for preparing the SD card. The recovery utility expects an .img file zipped up in  a.zip archive. After extracting the .xz file, zip it up. Open the recovery utility tool on chromebook and click the gear icon in the top right. Select "Use local image"![settings.png](https://willhaley.com/assets/setup-raspberry-pi-chromebook/recovery.png)
 Navigate to your .zip file and select the sd card from the drop down menu.
 ## Configure your wifi network
+## Install ROS on your raspberry pi
+
 
