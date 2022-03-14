@@ -13,6 +13,20 @@ The img download whould result in a .xz file in your downloads directory. This i
 Again this is fairly OS dependent, but [prepare the sd card](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#2-prepare-the-sd-card) has good instructions. Since I am using a chromebook, I followed a different approach to flash the ubuntu img to my sd card. Chrome OS has a recovery utility useful for preparing the SD card. The recovery utility expects an .img file zipped up in  a.zip archive. After extracting the .xz file, zip it up. Open the recovery utility tool on chromebook and click the gear icon in the top right. Select "Use local image"![settings.png](https://willhaley.com/assets/setup-raspberry-pi-chromebook/recovery.png)
 Navigate to your .zip file and select the sd card from the drop down menu.
 ## Configure your wifi network
+It may be easiest to connect your raspberry pi to a screen with a keyboard for this step. Allegedly you can modify the network-config file in system-boot on your newly flashed sd card, but this never worked for me.
+Instead I had to navigate to /etc/netplan and create a .yaml file for configuring the network. .yaml files are very particular about spacing so caution must be used. Some file editing programs will use tab characters instead of spaces which will make it so your .yaml file cannot be parsed.
+My file looks like this.
+`network:
+    ethernets:
+        eth0:
+            dhcp4: true
+    version: 2
+    wifis:
+        wlan0:
+            dhcp4: true
+            access-points:
+                "marauders-map5G":
+                    password: "up2nogood"`
 ## Install ROS on your raspberry pi
 
 
