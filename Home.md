@@ -29,11 +29,12 @@ My file looks like this.
                     password: "up2nogood"`
 Next run
 `sudo netplan --debug apply`
+You can ping a web server to check that your internet connection is working properly.
 To apply your new network settings.
 ## SSH
 You should now be able to use ssh to connect to your raspberry pi provided it is on the same network as your client device. Find the IP address assigned by your router to your raspberry pi then a client can connect using
 `ssh ubuntu@<ip-address>`
 The default username and password is "ubuntu". You should change this immediately. 
 ## Install ROS on your raspberry pi
-If you don't want a GUI installed alongside ROS it is important that you do not install the full version of ROS
+If you don't want a GUI installed alongside ROS it is important that you do not install the full version of ROS. This may matter for raspberry pis with limited available memory.
 
