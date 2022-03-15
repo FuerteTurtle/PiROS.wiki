@@ -36,5 +36,5 @@ You should now be able to use ssh to connect to your raspberry pi provided it is
 `ssh ubuntu@<ip-address>`
 The default username and password is "ubuntu". You should change this immediately. 
 ## Install ROS on your raspberry pi
-If you don't want a GUI installed alongside ROS it is important that you do not install the full version of ROS. This may matter for raspberry pis with limited available memory.
-
+If you don't want a GUI installed alongside ROS it is important that you do not install the full version of ROS. This may matter for raspberry pis with limited available memory. Simply follow the instructions provided by ros.org for installing ROS with Debian packages. Take care to install the base version if you do not want a GUI installed as the desktop version has some GUI dependencies and will (incorrectly) install a GUI on your raspberry pi.
+[https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html)
